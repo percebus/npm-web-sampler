@@ -312,7 +312,7 @@ $> npm run verify:docker
   <tbody>
     <tr>
       <td>
-        <img src="./assets/img/tools/bower.png" alt="bower logo" width="150" />
+        <img src="./assets/img/tools/bower.png" alt="bower logo" width="150" /><br />
         <code>bower</code>
       </td>
       <td align="center">
@@ -339,7 +339,7 @@ $> npm run verify:docker
     <tr>
       <td><img src="./assets/img/tools/helm.png" alt="helm logo" width="150" /></td>
       <td>
-        <img src="./assets/img/tools/husky.png" alt="husky logo" width="150" />
+        <img src="./assets/img/tools/husky.png" alt="husky logo" width="150" /><br />
         <code>husky</code>
       </td>
       <td><img src="./assets/img/tools/jasmine.png" alt="jasmine logo" width="150" /></td>
@@ -349,11 +349,11 @@ $> npm run verify:docker
       <td><img src="./assets/img/tools/junit.png" alt="junit logo" width="150" /></td>
       <td><img src="./assets/img/tools/kubernetes.png" alt="kubernetes logo" width="150" /></td>
       <td>
-        <img src="./assets/img/tools/lint-staged.png" alt="lint-staged logo" width="150" />
+        <img src="./assets/img/tools/lint-staged.png" alt="lint-staged logo" width="150" /><br />
         <code>lint-staged</code>
       </td>
       <td>
-        <img src="./assets/img/tools/mega-linter.png" alt="mega-linter logo" width="150" />
+        <img src="./assets/img/tools/mega-linter.png" alt="mega-linter logo" width="150" /><br />
         <code>mega-linter</code>
       </td>
     </tr>
