@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+# [3.3.0](https://github.com/percebus/npm-web-sampler/compare/v3.2.6...v3.3.0) (2026-11-28)
+
+### Features
+
+- **docs:** More logos ([#356](https://github.com/percebus/npm-web-sampler/issues/356)) ([44c7073](https://github.com/percebus/npm-web-sampler/commit/44c7073a1e72811ab388abcf1f8e70f826c6c8e2)), closes [#222](https://github.com/percebus/npm-web-sampler/issues/222)
+
 ## [3.2.6](https://github.com/percebus/npm-web-sampler/compare/v3.2.5...v3.2.6) (2026-11-28)
 
 ### Bug Fixes
