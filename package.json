@@ -170,7 +170,7 @@
     "@semantic-release/release-notes-generator": "^14.1.1",
     "browserslist": "^4.29.6",
     "dockerlint": "^0.3.9",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "frisby": "^2.2.0",
     "grunt": "^1.6.3",
     "grunt-contrib-clean": "^2.0.1",
@@ -191,7 +191,7 @@
     "posthtml-doctype": "^1.1.1",
     "prettier": "^3.10.1",
     "selenium-side-runner": "^4.0.13",
-    "selenium-webdriver": "^4.53.0",
+    "selenium-webdriver": "^4.54.0",
     "standardx": "^7.0.0",
     "testem": "^3.21.5",
     "update-browserslist-db": "^1.4.0"
