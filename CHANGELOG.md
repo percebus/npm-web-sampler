@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.2](https://github.com/percebus/npm-web-sampler/compare/v3.3.1...v3.3.2) (2026-12-20)
+
+### Bug Fixes
+
+- **`workflows`:** Add `pipx/.../setup` ([#365](https://github.com/percebus/npm-web-sampler/issues/365)) ([586587d](https://github.com/percebus/npm-web-sampler/commit/586587d5499cee96ecb00f6d3b075bc3f6e6d54e))
+
 ## [3.3.1](https://github.com/percebus/npm-web-sampler/compare/v3.3.0...v3.3.1) (2026-11-29)
 
 ### Bug Fixes
