@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.3](https://github.com/percebus/npm-web-sampler/compare/v3.3.2...v3.3.3) (2026-12-20)
+
+### Bug Fixes
+
+- **`workflows`:** Add `queue` ([#367](https://github.com/percebus/npm-web-sampler/issues/367)) ([1555102](https://github.com/percebus/npm-web-sampler/commit/1555102def38d2afc3538d9d2f991ad34bf3bd86))
+
 ## [3.3.2](https://github.com/percebus/npm-web-sampler/compare/v3.3.1...v3.3.2) (2026-12-20)
 
 ### Bug Fixes
