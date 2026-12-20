@@ -296,7 +296,6 @@ jobs:
     name: docker build --file Dockerfile.next --target
     needs: verify
     if: github.ref_name == 'main'
-    continue-on-error: true
     strategy:
       max-parallel: 10
       matrix:
