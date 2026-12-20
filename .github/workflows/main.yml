@@ -12,6 +12,7 @@ on:
 concurrency:
   group: ${{ github.ref }}-${{ github.workflow }}
   cancel-in-progress: ${{ github.ref_name != 'main' }}
+  queue: ${{ github.ref_name == 'main' && 'max' || 'single' }}
 
 env:
   # Disable HUSKY in CI
@@ -246,9 +247,9 @@ jobs:
   docker_build__matrix:
     name: docker build --target
     needs: verify
-    continue-on-error: true
     strategy:
       max-parallel: 10
+      fail-fast: false
       matrix:
         include:
           # - base
@@ -295,9 +296,9 @@ jobs:
     name: docker build --file Dockerfile.next --target
     needs: verify
     if: github.ref_name == 'main'
-    continue-on-error: true
     strategy:
       max-parallel: 10
+      fail-fast: false
       matrix:
         include:
           # - base
