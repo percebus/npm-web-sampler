@@ -247,9 +247,9 @@ jobs:
   docker_build__matrix:
     name: docker build --target
     needs: verify
-    continue-on-error: true
     strategy:
       max-parallel: 10
+      fail-fast: false
       matrix:
         include:
           # - base
@@ -298,6 +298,7 @@ jobs:
     if: github.ref_name == 'main'
     strategy:
       max-parallel: 10
+      fail-fast: false
       matrix:
         include:
           # - base
