@@ -1,5 +1,6 @@
 # trixie
-FROM nikolaik/python-nodejs:python3.14-nodejs25 AS base
+# FROM nikolaik/python-nodejs:python3.15-nodejs27 AS base # TODO
+FROM nikolaik/python-nodejs:python3.15-nodejs26 AS base
 
 COPY --from=hashicorp/terraform:1.15.5 /bin/terraform /usr/local/bin/terraform
 RUN terraform --version

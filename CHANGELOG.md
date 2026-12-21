@@ -1,5 +1,47 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.8](https://github.com/percebus/npm-web-sampler/compare/v3.3.7...v3.3.8) (2026-12-21)
+
+### Bug Fixes
+
+- **`workflows/main`:** disable node 27 ([6f9c8a9](https://github.com/percebus/npm-web-sampler/commit/6f9c8a921b250b539b0ec51d7ba84280dd344fb3))
+
+## [3.3.7](https://github.com/percebus/npm-web-sampler/compare/v3.3.6...v3.3.7) (2026-12-21)
+
+### Bug Fixes
+
+- **versions:** pt2 ([#371](https://github.com/percebus/npm-web-sampler/issues/371)) ([7dc8ce4](https://github.com/percebus/npm-web-sampler/commit/7dc8ce4092898a6f7f2b0256a2f3220d7ddb8b8d)), closes [#355](https://github.com/percebus/npm-web-sampler/issues/355)
+
+## [3.3.6](https://github.com/percebus/npm-web-sampler/compare/v3.3.5...v3.3.6) (2026-12-21)
+
+### Bug Fixes
+
+- **`workflows/main`:** More `pipx` shenannigans ([#370](https://github.com/percebus/npm-web-sampler/issues/370)) ([6c50ed0](https://github.com/percebus/npm-web-sampler/commit/6c50ed073e74c8ebb52c52aff1066c1aad46f8cf))
+
+## [3.3.5](https://github.com/percebus/npm-web-sampler/compare/v3.3.4...v3.3.5) (2026-12-21)
+
+### Bug Fixes
+
+- **megalinter:** And other stuff ([#369](https://github.com/percebus/npm-web-sampler/issues/369)) ([5fcc662](https://github.com/percebus/npm-web-sampler/commit/5fcc662b59e6cdd614b57af2219a60b4fd1ef310)), closes [#361](https://github.com/percebus/npm-web-sampler/issues/361)
+
+## [3.3.4](https://github.com/percebus/npm-web-sampler/compare/v3.3.3...v3.3.4) (2026-12-21)
+
+### Bug Fixes
+
+- **docker:** Reinstate `pipx` in upgrade ([#368](https://github.com/percebus/npm-web-sampler/issues/368)) ([9cd5162](https://github.com/percebus/npm-web-sampler/commit/9cd5162502978c94ef1dfc4515448a486354de2f))
+
+## [3.3.3](https://github.com/percebus/npm-web-sampler/compare/v3.3.2...v3.3.3) (2026-12-20)
+
+### Bug Fixes
+
+- **`workflows`:** Add `queue` ([#367](https://github.com/percebus/npm-web-sampler/issues/367)) ([1555102](https://github.com/percebus/npm-web-sampler/commit/1555102def38d2afc3538d9d2f991ad34bf3bd86))
+
+## [3.3.2](https://github.com/percebus/npm-web-sampler/compare/v3.3.1...v3.3.2) (2026-12-20)
+
+### Bug Fixes
+
+- **`workflows`:** Add `pipx/.../setup` ([#365](https://github.com/percebus/npm-web-sampler/issues/365)) ([586587d](https://github.com/percebus/npm-web-sampler/commit/586587d5499cee96ecb00f6d3b075bc3f6e6d54e))
+
 ## [3.3.1](https://github.com/percebus/npm-web-sampler/compare/v3.3.0...v3.3.1) (2026-11-29)
 
 ### Bug Fixes
