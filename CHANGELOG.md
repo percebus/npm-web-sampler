@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.8](https://github.com/percebus/npm-web-sampler/compare/v3.3.7...v3.3.8) (2026-12-21)
+
+### Bug Fixes
+
+- **`workflows/main`:** disable node 27 ([6f9c8a9](https://github.com/percebus/npm-web-sampler/commit/6f9c8a921b250b539b0ec51d7ba84280dd344fb3))
+
 ## [3.3.7](https://github.com/percebus/npm-web-sampler/compare/v3.3.6...v3.3.7) (2026-12-21)
 
 ### Bug Fixes
