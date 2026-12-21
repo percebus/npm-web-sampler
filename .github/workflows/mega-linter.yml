@@ -16,12 +16,6 @@ on: # NOTE: Choose either push or pull_request, but not both.
     branches:
       - main
 
-# Added
-concurrency:
-  group: ${{ github.ref }}-${{ github.workflow }}
-  cancel-in-progress: ${{ github.ref_name != 'main' }}
-  queue: ${{ github.ref_name == 'main' && 'max' || 'single' }}
-
 # Comment env block if you do not want to apply fixes
 env:
   # Apply linter fixes configuration
@@ -41,6 +35,7 @@ env:
 concurrency:
   group: ${{ github.ref }}-${{ github.workflow }}
   cancel-in-progress: ${{ github.ref_name != 'main' }}
+  queue: ${{ github.ref_name == 'main' && 'max' || 'single' }}
 
 jobs:
   megalinter:
