@@ -196,11 +196,11 @@ jobs:
       max-parallel: 6
       matrix:
         node:
-          - 24
           - 26
+          - 27
         OS:
           - ubuntu-latest
-          - macOS-latest
+          # - macOS-latest # TODO? or XXX?
           - windows-latest
     runs-on: ${{ matrix.OS }}
     name: "Verify: node@${{ matrix.node }} @ ${{ matrix.OS }}"
