@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.6](https://github.com/percebus/npm-web-sampler/compare/v3.3.5...v3.3.6) (2026-12-21)
+
+### Bug Fixes
+
+- **`workflows/main`:** More `pipx` shenannigans ([#370](https://github.com/percebus/npm-web-sampler/issues/370)) ([6c50ed0](https://github.com/percebus/npm-web-sampler/commit/6c50ed073e74c8ebb52c52aff1066c1aad46f8cf))
+
 ## [3.3.5](https://github.com/percebus/npm-web-sampler/compare/v3.3.4...v3.3.5) (2026-12-21)
 
 ### Bug Fixes
