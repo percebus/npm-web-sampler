@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.5](https://github.com/percebus/npm-web-sampler/compare/v3.3.4...v3.3.5) (2026-12-21)
+
+### Bug Fixes
+
+- **megalinter:** And other stuff ([#369](https://github.com/percebus/npm-web-sampler/issues/369)) ([5fcc662](https://github.com/percebus/npm-web-sampler/commit/5fcc662b59e6cdd614b57af2219a60b4fd1ef310)), closes [#361](https://github.com/percebus/npm-web-sampler/issues/361)
+
 ## [3.3.4](https://github.com/percebus/npm-web-sampler/compare/v3.3.3...v3.3.4) (2026-12-21)
 
 ### Bug Fixes
