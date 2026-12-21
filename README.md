@@ -8,7 +8,7 @@
 [`TODO`s](./TODO.md)
 
 - `pull_request`
-  - [![Semantic Pull-Request](https://github.com/percebus/npm-web-sampler/actions/workflows/pull_request_target.yml/badge.svg?event=pull_request)](https://github.com/percebus/npm-web-sampler/actions/workflows/pull_request_target.yml)
+  - [![Semantic Pull-Request](https://github.com/percebus/npm-web-sampler/actions/workflows/pull_request_target.yml/badge.svg?event=pull_request_target)](https://github.com/percebus/npm-web-sampler/actions/workflows/pull_request_target.yml)
   - [![Pull Request](https://github.com/percebus/npm-web-sampler/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/npm-web-sampler/actions/workflows/pull_request.yml)
   - [![helm](https://github.com/percebus/npm-web-sampler/actions/workflows/branch.helm.yml/badge.svg?event=pull_request)](https://github.com/percebus/npm-web-sampler/actions/workflows/branch.helm.yml)
   - [![terraform](https://github.com/percebus/npm-web-sampler/actions/workflows/branch.terra.yml/badge.svg?event=pull_request)](https://github.com/percebus/npm-web-sampler/actions/workflows/branch.terra.yml)
