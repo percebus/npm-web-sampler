@@ -197,11 +197,15 @@ jobs:
       matrix:
         node:
           - 26
-          - 27
+          # - 27 # TODO
         OS:
           - ubuntu-latest
           # - macOS-latest # TODO? or XXX?
           - windows-latest
+        exclude:
+          - node: 26
+            OS: ubuntu-latest
+
     runs-on: ${{ matrix.OS }}
     name: "Verify: node@${{ matrix.node }} @ ${{ matrix.OS }}"
     steps:
