@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.7](https://github.com/percebus/npm-web-sampler/compare/v3.3.6...v3.3.7) (2026-12-21)
+
+### Bug Fixes
+
+- **versions:** pt2 ([#371](https://github.com/percebus/npm-web-sampler/issues/371)) ([7dc8ce4](https://github.com/percebus/npm-web-sampler/commit/7dc8ce4092898a6f7f2b0256a2f3220d7ddb8b8d)), closes [#355](https://github.com/percebus/npm-web-sampler/issues/355)
+
 ## [3.3.6](https://github.com/percebus/npm-web-sampler/compare/v3.3.5...v3.3.6) (2026-12-21)
 
 ### Bug Fixes
