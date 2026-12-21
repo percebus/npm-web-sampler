@@ -197,7 +197,6 @@ jobs:
       matrix:
         node:
           - 24
-          - 25
           - 26
         OS:
           - ubuntu-latest
@@ -213,6 +212,8 @@ jobs:
           ls_options: ""
 
       - uses: percebus/github-actions-python/.github/actions/setup@main
+      - uses: percebus/github-actions-pipx/.github/actions/setup@main
+
       - uses: percebus/github-actions-node/.github/actions/setup@main
         with:
           node-version: ${{ matrix.node }}
