@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.4](https://github.com/percebus/npm-web-sampler/compare/v3.3.3...v3.3.4) (2026-12-21)
+
+### Bug Fixes
+
+- **docker:** Reinstate `pipx` in upgrade ([#368](https://github.com/percebus/npm-web-sampler/issues/368)) ([9cd5162](https://github.com/percebus/npm-web-sampler/commit/9cd5162502978c94ef1dfc4515448a486354de2f))
+
 ## [3.3.3](https://github.com/percebus/npm-web-sampler/compare/v3.3.2...v3.3.3) (2026-12-20)
 
 ### Bug Fixes
