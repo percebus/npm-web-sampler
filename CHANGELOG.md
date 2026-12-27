@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.10](https://github.com/percebus/npm-web-sampler/compare/v3.3.9...v3.3.10) (2026-12-27)
+
+### Bug Fixes
+
+- **`package.json`:** `approve`d `install-scripts` ([#375](https://github.com/percebus/npm-web-sampler/issues/375)) ([35f92f1](https://github.com/percebus/npm-web-sampler/commit/35f92f1ebb1588dfd77daba0df82858fd645d183))
+
 ## [3.3.9](https://github.com/percebus/npm-web-sampler/compare/v3.3.8...v3.3.9) (2026-12-27)
 
 ### Bug Fixes
