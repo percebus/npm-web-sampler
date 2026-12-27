@@ -170,7 +170,7 @@
     "@semantic-release/release-notes-generator": "^14.1.1",
     "browserslist": "^4.29.6",
     "dockerlint": "^0.3.9",
-    "eslint-config-prettier": "^10.1.9",
+    "eslint-config-prettier": "^10.2.0",
     "frisby": "^2.2.0",
     "grunt": "^1.6.3",
     "grunt-contrib-clean": "^2.0.1",
