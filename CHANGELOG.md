@@ -1,5 +1,11 @@
 # npm-web-sampler CHANGELOG
 
+## [3.3.9](https://github.com/percebus/npm-web-sampler/compare/v3.3.8...v3.3.9) (2026-12-27)
+
+### Bug Fixes
+
+- **`workflows/pull_request`:** point to `github-actions-pip-audit` ([#373](https://github.com/percebus/npm-web-sampler/issues/373)) ([0203296](https://github.com/percebus/npm-web-sampler/commit/0203296baf36297845d17b0ec5fef68b3aaeeb48))
+
 ## [3.3.8](https://github.com/percebus/npm-web-sampler/compare/v3.3.7...v3.3.8) (2026-12-21)
 
 ### Bug Fixes
